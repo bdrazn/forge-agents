@@ -6,7 +6,13 @@ The missing reply tells us the agent lost contact. It tells us very little about
 
 I built Forge Agents to coordinate work across an editor, a Mac and remote machines. A run can involve several workers, a human approval and an interruption between any two steps. The runtime keeps enough state to ask what has already happened before deciding what to do next.
 
-[Explore the project](https://jimpopoola-website.vercel.app/work#agents) · [See a production handoff](https://github.com/bdrazn/forge-bdleads) · [Follow a remote job](https://github.com/bdrazn/forge-remote)
+[Explore the project](https://jimpopoola.tech/work#agents) · [See a production handoff](https://github.com/bdrazn/forge-bdleads) · [Follow a remote job](https://github.com/bdrazn/forge-remote)
+
+## Follow an early run
+
+[Watch the May 25, 2026 editor demonstration](https://www.youtube.com/watch?v=OmpmWuX9aqA) · [Explore the timeline](https://jimpopoola.tech/history) · [Short videos on TikTok](https://www.tiktok.com/@soundforge000)
+
+In the recording, watch for the moments when the agent needs information from an earlier step. The design question I kept coming back to was what another worker would need to resume the same investigation.
 
 ## Three decisions the runtime has to make
 
